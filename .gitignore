@@ -1,0 +1,7 @@
+mo
+mo.exe
+*.exe
+*.dll
+*.so
+*.dylib
+dist/
